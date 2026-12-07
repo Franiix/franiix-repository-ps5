@@ -1,0 +1,58 @@
+{
+  "name": "Franiix PS5",
+  "payloads": [
+    {
+      "id": "ftpsrv",
+      "name": "ftpsrv",
+      "filename": "ftpsrv-ps5.elf",
+      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5.elf",
+      "version": "v0.22",
+      "last_update": "2026-11-08",
+      "checksum": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757",
+      "category": "Networking",
+      "author": "ps5-payload-dev",
+      "description": "FTP server on port 2121, to copy files to and from the PS5.",
+      "source": "https://github.com/ps5-payload-dev/ftpsrv"
+    },
+    {
+      "id": "kstuff-ng",
+      "name": "kstuff-ng",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
+      "version": "v1.04",
+      "last_update": "2026-12-04",
+      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
+      "category": "System",
+      "author": "EchoStretch",
+      "description": "kstuff-ng payload.",
+      "source": "https://github.com/EchoStretch/kstuff-ng"
+    },
+    {
+      "id": "vi-patch",
+      "name": "VI-Patch",
+      "filename": "vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf",
+      "version": "v1.9.5",
+      "last_update": "2026-12-06",
+      "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
+      "category": "Games",
+      "author": "ZiZc3",
+      "description": "Patches for Grand Theft Auto VI (PPSA38500). Load it before starting the game.",
+      "details_url": "https://raw.githubusercontent.com/ZiZc3/VI-Patch/v1.9.5/README.md",
+      "source": "https://github.com/ZiZc3/VI-Patch"
+    },
+    {
+      "id": "lpz-framegen",
+      "name": "LPZ Framegen",
+      "filename": "lpz_framegen.elf",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.5/lpz_framegen.elf",
+      "version": "v1.3.5",
+      "last_update": "2026-12-07",
+      "checksum": "ef7e82cfd308cb46c58ec71bcfb7a8aa98c257392b0a438bc64c92999ccbfcaa",
+      "category": "Games",
+      "author": "Lilpez",
+      "description": "Frame generation 30 to 60 FPS for GTA VI (PPSA38500) on a base PS5.",
+      "source": "https://github.com/Lilpez/LPZ-Framegen"
+    }
+  ]
+}
