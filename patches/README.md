@@ -23,3 +23,13 @@ Le patch XML si attivano da **PS Patch System** (scheda PS5 > Grand Theft Auto V
 
 ## 3. Payload che vanno caricati prima del gioco
 `vi-patch` e `lpz-framegen` sono payload: si avviano da Payload Manager prima di aprire GTA VI.
+
+## 4. ProsperoStore (app store per la PS5)
+App, non payload: non si installa da Payload Manager. Fonte: [darkxex/ProsperoStore](https://github.com/darkxex/ProsperoStore/releases) (file `PPSA99000.zip`).
+
+Requisiti: payload **shadowmountplus** (1.7beta4 o più nuovo, nel catalogo) in esecuzione, un caricatore ELF sulla porta 9021, data e ora della PS5 corrette.
+
+1. Scaricare `PPSA99000.zip` dal PC e decomprimerlo.
+2. Con ftpsrv copiare la cartella `PPSA99000` in `/data/homebrew/`, così che `eboot.bin` sia in `/data/homebrew/PPSA99000/eboot.bin` (non una cartella più in basso).
+3. Aspettare qualche secondo: ShadowMountPlus lo aggiunge alla schermata home.
+4. Se compare l'errore CE-107750-0, impostare i permessi `777` su `PPSA99000` e su tutto il contenuto (ftpsrv di norma li scrive già giusti).

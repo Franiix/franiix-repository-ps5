@@ -15,6 +15,19 @@
       "source": "https://github.com/ps5-payload-dev/ftpsrv"
     },
     {
+      "id": "shadowmountplus",
+      "name": "ShadowMountPlus",
+      "filename": "shadowmountplus.elf",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
+      "version": "1.7beta12",
+      "last_update": "2026-11-08",
+      "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
+      "category": "System",
+      "author": "drakmor",
+      "description": "Auto-mounter for apps and game backups. Required by ProsperoStore (1.7beta4 or newer).",
+      "source": "https://github.com/drakmor/ShadowMountPlus"
+    },
+    {
       "id": "kstuff-ng",
       "name": "kstuff-ng",
       "filename": "kstuff.elf",
